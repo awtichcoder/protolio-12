@@ -1,0 +1,15 @@
+{
+  // Đổi "name" cho TRÙNG với tên Worker bạn đã tạo trên Cloudflare dashboard
+  "name": "portfolio-pak",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-06-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  // Không ghi "id": Wrangler sẽ tự tạo KV namespace ở lần deploy đầu.
+  // Nếu bị lỗi, tạo KV thủ công rồi thêm "id": "<KV_ID>" vào dòng dưới.
+  "kv_namespaces": [
+    { "binding": "VISITS" }
+  ]
+}
